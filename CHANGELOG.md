@@ -12,7 +12,7 @@ All player-visible changes to **Off-Peak VR Mod** are documented here.
 - **Good Samaritan Conscience Guard**: Gently warns you with an amber shimmer and tactile hesitation before consuming or taking your first unpaid item so you never forfeit a clean conscience by accident.
 - **Comfort-First Exploration & Finale**: Smooth walk, Arc Teleport (plus an optional long-range **Super Teleport**), Snap/Smooth turning, dynamic vignette, seated/standing calibration, VR-safe psychedelic cookie visuals, unlocked camera during dramatic story beats with subtle directional guidance, and a grounded 4-theme Observation Train Carriage for the finale.
 - **Automatic Bilingual Adaptation**: Single unified mod build automatically adapts its entire VR interface to English or Simplified Chinese depending on whether you play the original English game or the compatible Chinese localization patch.
-- **One-Click Installer & Uninstaller**: Self-contained release package with `Install_VR_Mod.bat`, `Uninstall_VR_Mod.bat`, and offline bilingual manuals (`MANUAL_EN.md` / `MANUAL_ZH.md`).
+- **One-Click Installer & Uninstaller**: Self-contained release package with `Install_VR_Mod.bat`, `Uninstall_VR_Mod.bat`, and offline bilingual install/usage guides (`README.txt` / `使用说明.txt`).
 
 ### Tested Setup
 - NVIDIA GeForce RTX 5080 + Meta Quest 3 + Virtual Desktop (VD / OpenXR VDXR)
