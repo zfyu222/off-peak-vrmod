@@ -1,0 +1,23 @@
+# Build outputs & local scratch
+build/
+out/
+dist/
+*.zip
+*.sha256
+
+# Logs, traces & crash dumps
+*.log
+*.jsonl
+*.ndjson
+*.dmp
+*.mdmp
+
+# Decompiler / RE outputs (never commit game code or game data)
+*.gpr
+*.rep/
+*.idb
+*.i64
+*.asm
+*.pak
+decompiled/
+signatures/

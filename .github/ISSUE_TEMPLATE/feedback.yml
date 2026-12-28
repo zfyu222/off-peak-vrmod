@@ -1,0 +1,83 @@
+# Playtest feedback form for Off-Peak VR Mod.
+name: Playtest feedback
+description: Report a bug, a comfort or controls problem, or an idea for Off-Peak VR Mod.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for playing and testing **Off-Peak VR Mod**! One problem per issue is easiest to investigate, though a list of notes is welcome too.
+        Issues are public — please check screenshots or logs for personal details before posting.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback is this?
+      multiple: true
+      options:
+        - Bug or crash
+        - Controls or hand interaction
+        - Comfort or motion
+        - Visuals or readability
+        - Performance
+        - Install, update or uninstall
+        - Idea or general notes
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: From the ZIP filename, for example off-peak-vrmod-v1.0.0.zip.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: headset
+    attributes:
+      label: Headset & Connection
+      options:
+        - Meta Quest 3 with Virtual Desktop
+        - Meta Quest (other) with Virtual Desktop
+        - Meta Quest with Link or Air Link
+        - Meta Quest with Steam Link
+        - Valve Index
+        - PICO / PSVR2 / Other OpenXR PCVR (please specify below)
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+      placeholder: NVIDIA GeForce RTX 5080
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in the game?
+      multiple: true
+      options:
+        - Launcher or installer
+        - Wayfinder menu / settings
+        - Opening corridor & entrance
+        - Main station concourse & upper walkways
+        - Shops (Pizza, Vinyl, Ramen, Cookies, Bar)
+        - Subway underground & secret passages
+        - Ending confrontation & train finale
+        - Dialogue or subtitles
+        - Other
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe what went wrong and what you were doing right before it happened.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots, videos or log
+      description: Drag screenshots or log files here if helpful. Link long videos instead of uploading them.
